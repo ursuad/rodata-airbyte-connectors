@@ -1,0 +1,17 @@
+# Airbyte CDK
+airbyte-cdk>=0.80.0
+
+# Data processing (same as rodata)
+polars>=1.0.0
+requests>=2.31.0
+pyyaml>=6.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# File reading
+openpyxl>=3.1.0
+charset-normalizer>=3.3.0
+xlsx2csv>=0.8.0  # Memory-efficient XLSX to CSV conversion
+
+# Direct ClickHouse loader
+clickhouse-driver>=0.2.6

@@ -1,0 +1,56 @@
+documentationUrl: https://github.com/code4romania/rodata
+connectionSpecification:
+  $schema: http://json-schema.org/draft-07/schema#
+  title: Data.gov.ro Source Spec
+  type: object
+  required: []
+  additionalProperties: true
+  properties:
+    streams:
+      type: array
+      title: Streams to sync
+      description: Select which datasets to sync from data.gov.ro
+      items:
+        type: string
+        enum:
+          - seap_direct_purchases
+          - seap_awarded_contracts
+          - onrc_companies
+          - onrc_legal_reps
+      default:
+        - seap_direct_purchases
+      order: 0
+
+    start_year:
+      type: integer
+      title: Start Year
+      description: Only sync data from this year onwards (for SEAP datasets)
+      default: 2025
+      minimum: 2020
+      maximum: 2026
+      order: 1
+
+    quarters:
+      type: array
+      title: Quarters
+      description: Which quarters to sync (for SEAP datasets). Leave empty for all quarters.
+      items:
+        type: string
+        enum:
+          - Q1
+          - Q2
+          - Q3
+          - Q4
+      default:
+        - Q1
+        - Q2
+        - Q3
+        - Q4
+      order: 2
+
+    ckan_base_url:
+      type: string
+      title: CKAN Base URL
+      description: Base URL for the CKAN instance (default is data.gov.ro)
+      default: https://data.gov.ro
+      order: 3

@@ -1,0 +1,115 @@
+# ONRC Legal Representatives (OD_REPREZENTANTI_LEGALI)
+# Data from data.gov.ro - National Trade Register Office
+# NOTE: This file uses ^ as delimiter, not comma
+
+dataset_id: "8d8df42c-830a-425e-8d5e-ed975b9073ac"
+table_name: "onrc_legal_reps"
+description: "Legal representatives of companies registered with ONRC"
+
+# CSV options - Note: quote_char=null disables quoting since values contain literal quotes
+csv_options:
+  separator: "^"
+  encoding: "utf-8-sig"  # Handle BOM
+  quote_char: null  # Disable quoting - data has literal quotes in values
+
+# Resource patterns
+resource_patterns:
+  - "OD_REPREZENTANTI_LEGALI"
+  - "od_reprezentanti_legali"
+
+# Column mappings based on actual column names from data.gov.ro files:
+# COD_INMATRICULARE^PERSOANA_IMPUTERNICITA^CALITATE^DATA_NASTERE^
+# LOCALITATE_NASTERE^JUDET_NASTERE^TARA_NASTERE^LOCALITATE^JUDET^TARA
+
+column_mappings:
+  registration_number:
+    source_columns:
+      - "COD_INMATRICULARE"
+      - "NR_INREG"
+    type: "string"
+    required: true
+    description: "Company registration number (J...) - links to companies table"
+
+  rep_name:
+    source_columns:
+      - "PERSOANA_IMPUTERNICITA"
+      - "NUME"
+      - "Nume"
+      - "NUME_REPREZENTANT"
+    type: "string"
+    required: true
+    description: "Name of the legal representative"
+
+  rep_role:
+    source_columns:
+      - "CALITATE"
+      - "FUNCTIE"
+      - "Functie"
+      - "ROL"
+    type: "string"
+    required: false
+    description: "Role (administrator, director, lichidator, etc.)"
+
+  birth_date:
+    source_columns:
+      - "DATA_NASTERE"
+    type: "date"
+    required: false
+    description: "Date of birth"
+
+  birth_locality:
+    source_columns:
+      - "LOCALITATE_NASTERE"
+    type: "string"
+    required: false
+    description: "Birth locality"
+
+  birth_county:
+    source_columns:
+      - "JUDET_NASTERE"
+    type: "string"
+    required: false
+    description: "Birth county"
+
+  birth_country:
+    source_columns:
+      - "TARA_NASTERE"
+    type: "string"
+    required: false
+    description: "Birth country"
+
+  residence_locality:
+    source_columns:
+      - "LOCALITATE"
+    type: "string"
+    required: false
+    description: "Residence locality"
+
+  residence_county:
+    source_columns:
+      - "JUDET"
+    type: "string"
+    required: false
+    description: "Residence county"
+
+  residence_country:
+    source_columns:
+      - "TARA"
+    type: "string"
+    required: false
+    description: "Residence country"
+
+# Fields for source_row_id hash
+hash_fields:
+  - "registration_number"
+  - "rep_name"
+  - "rep_role"
+
+# This table gets snapshot_date from resource metadata
+snapshot_date_from_metadata: true
+
+# SQLite indexes
+indexes:
+  - columns: ["registration_number"]
+  - columns: ["rep_name"]
+  - columns: ["rep_role"]

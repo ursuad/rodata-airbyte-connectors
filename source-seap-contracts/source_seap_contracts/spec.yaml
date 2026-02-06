@@ -1,0 +1,50 @@
+documentationUrl: https://github.com/ursuad/rodata-airbyte-connectors
+connectionSpecification:
+  $schema: http://json-schema.org/draft-07/schema#
+  title: SEAP Awarded Contracts Source Spec
+  type: object
+  required: []
+  additionalProperties: true
+  properties:
+    start_year:
+      type: integer
+      title: Start Year
+      description: Only sync data from this year onwards
+      default: 2025
+      minimum: 2020
+      maximum: 2030
+      order: 0
+
+    end_year:
+      type: integer
+      title: End Year
+      description: Only sync data up to and including this year
+      default: 2025
+      minimum: 2020
+      maximum: 2030
+      order: 1
+
+    quarters:
+      type: array
+      title: Quarters
+      description: Which quarters to sync. Leave empty for all quarters.
+      items:
+        type: string
+        enum:
+          - Q1
+          - Q2
+          - Q3
+          - Q4
+      default:
+        - Q1
+        - Q2
+        - Q3
+        - Q4
+      order: 2
+
+    ckan_base_url:
+      type: string
+      title: CKAN Base URL
+      description: Base URL for the CKAN instance (default is data.gov.ro)
+      default: https://data.gov.ro
+      order: 3

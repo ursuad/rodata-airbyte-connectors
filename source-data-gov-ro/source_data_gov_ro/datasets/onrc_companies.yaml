@@ -1,0 +1,164 @@
+# ONRC Companies (OD_FIRME)
+# Data from data.gov.ro - National Trade Register Office
+# NOTE: This file uses ^ as delimiter, not comma
+
+dataset_id: "8d8df42c-830a-425e-8d5e-ed975b9073ac"
+table_name: "onrc_companies"
+description: "Companies registered with the Romanian National Trade Register Office (ONRC)"
+
+# CSV options - Note: quote_char=null disables quoting since values contain literal quotes
+csv_options:
+  separator: "^"
+  encoding: "utf-8-sig"  # Handle BOM
+  quote_char: null  # Disable quoting - data has literal quotes in values
+
+# Resource patterns
+resource_patterns:
+  - "OD_FIRME"
+  - "od_firme"
+
+# Column mappings based on actual column names from data.gov.ro files:
+# DENUMIRE^CUI^COD_INMATRICULARE^DATA_INMATRICULARE^EUID^FORMA_JURIDICA^
+# ADR_TARA^ADR_JUDET^ADR_LOCALITATE^ADR_DEN_STRADA^ADR_NR_STRADA^ADR_BLOC^
+# ADR_SCARA^ADR_ETAJ^ADR_APARTAMENT^ADR_COD_POSTAL^ADR_SECTOR^ADR_COMPLETARE^WEB^TARA_FIRMA_MAMA
+
+column_mappings:
+  cui:
+    source_columns:
+      - "CUI"
+      - "Cui"
+      - "COD_UNIC"
+    type: "cui"
+    required: true
+    description: "Unique fiscal identification code"
+
+  company_name:
+    source_columns:
+      - "DENUMIRE"
+      - "Denumire"
+      - "NUME_FIRMA"
+    type: "string"
+    required: true
+    description: "Company name"
+
+  registration_number:
+    source_columns:
+      - "COD_INMATRICULARE"
+      - "NR_INREG"
+      - "CodInmatriculare"
+    type: "string"
+    required: false
+    description: "Trade register registration number (J...)"
+
+  registration_date:
+    source_columns:
+      - "DATA_INMATRICULARE"
+      - "DATA_INREG"
+      - "DataInmatriculare"
+    type: "date"
+    required: false
+    description: "Date of registration"
+
+  euid:
+    source_columns:
+      - "EUID"
+    type: "string"
+    required: false
+    description: "European Unique Identifier"
+
+  legal_form:
+    source_columns:
+      - "FORMA_JURIDICA"
+      - "FormaJuridica"
+      - "TIP_FIRMA"
+    type: "string"
+    required: false
+    description: "Legal form (SRL, SA, PFA, etc.)"
+
+  country:
+    source_columns:
+      - "ADR_TARA"
+    type: "string"
+    required: false
+    description: "Country"
+
+  county:
+    source_columns:
+      - "ADR_JUDET"
+      - "JUDET"
+    type: "string"
+    required: false
+    description: "County"
+
+  locality:
+    source_columns:
+      - "ADR_LOCALITATE"
+      - "LOCALITATE"
+    type: "string"
+    required: false
+    description: "City/town"
+
+  street_name:
+    source_columns:
+      - "ADR_DEN_STRADA"
+    type: "string"
+    required: false
+    description: "Street name"
+
+  street_number:
+    source_columns:
+      - "ADR_NR_STRADA"
+    type: "string"
+    required: false
+    description: "Street number"
+
+  building:
+    source_columns:
+      - "ADR_BLOC"
+    type: "string"
+    required: false
+    description: "Building/block"
+
+  postal_code:
+    source_columns:
+      - "ADR_COD_POSTAL"
+    type: "string"
+    required: false
+    description: "Postal code"
+
+  sector:
+    source_columns:
+      - "ADR_SECTOR"
+    type: "string"
+    required: false
+    description: "Sector (for Bucharest)"
+
+  website:
+    source_columns:
+      - "WEB"
+    type: "string"
+    required: false
+    description: "Company website"
+
+  parent_country:
+    source_columns:
+      - "TARA_FIRMA_MAMA"
+    type: "string"
+    required: false
+    description: "Country of parent company"
+
+# Fields for source_row_id hash
+hash_fields:
+  - "cui"
+  - "company_name"
+  - "registration_number"
+
+# This table gets snapshot_date from resource metadata
+snapshot_date_from_metadata: true
+
+# SQLite indexes
+indexes:
+  - columns: ["cui"]
+  - columns: ["company_name"]
+  - columns: ["county"]
+  - columns: ["legal_form"]

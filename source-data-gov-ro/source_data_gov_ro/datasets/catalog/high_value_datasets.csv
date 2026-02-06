@@ -1,0 +1,101 @@
+rank,score,id,title,organization,num_resources,formats,total_size_mb,modified
+1,1185,00138538-d1f2-4209-a14c-e4c12b6792f4,Arierate,Ministerul Finanțelor Publice,249,XLS,2.48,2020-05-25T11:22:44.422248
+2,895,c95b8a82-ddec-4284-a821-bbcebcdd3879,Indicatori PNS 2025,Casa Națională de Asigurări de Sănătate,174,XLS|XLSX,3.16,2026-01-12T11:52:23.930977
+3,760,d9659244-59ed-478f-86f7-9aefbac373a0,Indicatori PNS (1) -  2022,Casa Națională de Asigurări de Sănătate,150,XLSX,2.72,2023-04-03T13:28:58.418398
+4,630,f278ca7c-97c1-411d-be3d-2a83ab342739,Evidenta licente A.N.R.S.C.,Autoritatea Națională de Reglementare pentru Serviciile Comunitare de Utilități Publice,120,XLS|CSV,26.95,2025-12-23T12:37:48.275220
+5,605,cde8f757-2800-4d3d-b5e1-cb55fa883722,Situatia lunara a platilor I.S.C. la nivel national,Inspectoratul de Stat în Construcții,114,XLS|XLSX,2.3,2026-01-20T11:04:08.816579
+6,600,0bcc579f-f9ac-4ead-954d-e7950e29d97d,Proiecte contractate,Ministerul Investițiilor și Proiectelor Europene,114,XLSX,107.76,2024-09-16T09:36:38.927722
+7,560,95415eed-1aa1-43cf-a552-46237fd86c07,Mecanismul de feed-back al pacientului,Ministerul Sănătății,109,XLS|XLSX|.XLSX,26.85,2026-01-15T12:54:51.945957
+8,510,2154ab48-5e4b-488d-958e-7e001fddbb3c,Date statistice CNAS,Casa Națională de Asigurări de Sănătate,97,XLSX,3.93,2026-01-12T10:40:32.984631
+9,505,10767d4c-8398-4b60-b17a-aa526f55e946,Stadiul absorbtiei fondurilor europene 2014-2020,Ministerul Investițiilor și Proiectelor Europene,96,XLSX,23.91,2026-01-16T12:50:18.545418
+10,480,2acf0c13-f5d0-4e72-8189-de3d007e4a02,Programul anual al achizitiilor publice la nivelul I.S.C.,Inspectoratul de Stat în Construcții,89,XLS|XLSX,8.46,2026-01-20T10:50:08.124834
+11,470,e8db8703-9525-465a-948b-bdaaac966575,Raport privind indemnizatia de crestere a copilului,Agenția Națională pentru Plăți și Inspecție Socială,95,CSV|.CSV,0.18,2025-12-19T09:58:02.698260
+12,465,aaf5332f-c81d-4637-8de2-c50b67f401c2,Indicatori PNS 2023-(1),Casa Națională de Asigurări de Sănătate,92,XLSX,1.56,2024-04-16T05:59:31.905596
+13,455,abd43f20-b8b0-495f-85c2-5e369bab4977,Indicatori PNS 2024 (2),Casa Națională de Asigurări de Sănătate,89,XLS|XLSX,1.59,2025-01-22T12:28:31.547217
+14,450,eaf0d41c-f46b-49de-b56e-24104aa4e78e,Raport privind alocatia de stat pentru copii,Agenția Națională pentru Plăți și Inspecție Socială,95,CSV|.CSV,0.17,2025-12-19T12:30:24.850055
+15,440,4f160ea1-4a1b-4e4f-b318-1fd92ae22b2e,Indicatori PNS 2024 (1),Casa Națională de Asigurări de Sănătate,86,XLS|XLSX,1.54,2024-10-17T13:39:45.654903
+16,375,4a4903c4-b1e3-46d1-82a5-238287f9496c,Achizitii publice 2007-2015 (Contracte),Autoritatea pentru Digitalizarea României,63,CSV,2601.77,2023-12-05T13:32:13.157982
+17,345,bc75158d-e9eb-4731-8a05-c80f3b7369f5,Raport privind alocatia pentru sustinerea familiei,Agenția Națională pentru Plăți și Inspecție Socială,73,CSV|TXT|.CSV,0.09,2025-07-28T08:38:59.383180
+18,330,b86a78a3-7f88-4b53-a94f-015082592466,Transparenta COVID-19,Ministerul Sănătății,63,XLSX|.XLSX,60.84,2025-02-01T08:00:35.872599
+19,325,aa1134bc-acdf-4bfb-946c-a8862b00ba0c,Indicatori PNS 2023- (2),Casa Națională de Asigurări de Sănătate,63,XLS|XLSX,1.11,2024-04-16T05:57:33.427791
+20,310,8e392ecd-3a95-41ad-9e26-ceb98d3ed301,Datoria guvernamentală 2024 - 2020,Ministerul Finanțelor,60,XLS,3.23,2025-10-07T11:44:02.679057
+21,310,f18abb82-0f95-4de0-ae58-80f0058d6476,Indicatori PNS 2024 (4),Casa Națională de Asigurări de Sănătate,61,XLS|XLSX,1.06,2025-05-13T09:07:54.369740
+22,305,4fb44d91-6671-463f-b75c-6b6073a4e6fc,Raport privind ajutorul social - Venitul Minim Garantat,Agenția Națională pentru Plăți și Inspecție Socială,72,CSV|TXT|.CSV,0.09,2025-07-24T08:56:47.100197
+23,300,c1c5fa11-bb67-49ba-85ef-e3d9d286ed05,Situatia platilor Directia Nationala de Probatiune - Titlul 10,Ministerul Justiției,72,XLS|XLSX|.XLSX,0.44,2022-02-02T10:05:56.227050
+24,300,f8eb3d13-9016-47ef-9b26-4392d8ef5184,Situatia platilor Directia Nationala de Probatiune - Titlul 20,Ministerul Justiției,69,XLS|XLSX|.XLS|.XLSX,1.9,2022-01-12T07:51:21.857947
+25,295,df304205-2020-4cda-a215-fbfa138e5cf4,Achiziții derulate de unitățile sanitare publice in anul 2025,Ministerul Sănătății,48,XLS,426.18,2026-01-19T13:58:10.227404
+26,295,6c62a17e-8138-44b4-beed-c3d1db4551b0,Plati surse proprii-subventii ANL,Agenția Națională pentru Locuințe,63,XLS|XLSX|.XLSX,1.72,2025-03-11T09:07:19.953773
+27,290,f8353c0e-fee9-4aa3-b26d-be0e96c328a7,Situații financiare 2021,Ministerul Finanțelor Publice,171,CSV|TXT,689.18,2025-05-12T07:44:24.102584
+28,285,c5a9935b-0067-4cb6-a0a8-5de9f8ee7d3c,Achiziții derulate de unitățile sanitare publice in anul 2024,Ministerul Sănătății,48,XLS,419.31,2025-03-06T13:36:14.955987
+29,260,38b4b93f-62df-4055-a162-9f85541f08ec,Execuția bugetară a Departamentului pentru lupta antifraudă,Departamentul pentru Lupta Antifraudă,78,XLS|.XLSX|XLSX|.XLS,3.78,2026-02-03T10:39:12.781212
+30,250,c943d93a-b732-4d87-a89c-e7b78ca306d2,Date de identificare plătitori actualizate mai 2020,Ministerul Finanțelor Publice,44,CSV,1181.26,2020-05-19T09:56:09.273402
+31,240,8e5fedf7-0ef4-463d-b7f0-98087b91ab06,Date de identificare plătitori actualizate iulie 2019,Ministerul Finanțelor Publice,44,CSV,29.52,2020-05-18T12:56:37.883640
+32,225,b93e0946-2592-4ed7-a520-e07cba6acd07,"Parc auto Romania(se actualizeaza anual, pana la 31 martie)",Direcţia Regim Permise de Conducere şi Înmatriculare a Vehiculelor,37,XLS|CSV|XLSX|.CSV,405.01,2026-01-15T13:41:37.505777
+33,225,a2624786-8fdf-4083-97ce-534a4b4167b9,Achiziții derulate de unitățile sanitare publice in anul 2023,Ministerul Sănătății,50,XLS|XLSX|.XLSX,428.98,2024-01-04T09:00:41.266028
+34,220,cba21dc0-d285-436b-9ade-042c30870f53,Indicatori PNS (2) - 2022,Casa Națională de Asigurări de Sănătate,42,XLSX,0.69,2023-03-31T07:42:36.702271
+35,215,c11eb481-dd91-434f-bbda-66ce09e5debe,Sinteza activităţilor desfăşurate de I.S.C.,Inspectoratul de Stat în Construcții,38,XLS|DOC,11.92,2026-01-20T10:42:40.558604
+36,215,fa2fee98-7345-450a-8ad9-572d243ebde2,Execuția bugetară a Cancelariei Prim-Ministrului,Cancelaria Prim-Ministrului,37,XLSX,0.93,2025-11-18T13:04:11.389691
+37,210,9bd9f0a5-b6f2-4d0d-a437-a143e6354edb,Indicatori PNS 2023  (3),Casa Națională de Asigurări de Sănătate,40,XLSX,0.68,2024-08-05T06:44:25.891433
+38,200,29630de6-8c9f-47f2-aa1d-fe6919770ed2,Indicatori întreprinderi publice,Ministerul Finanțelor Publice,43,XLS|PDF|XLSX,0.04,2021-06-22T14:18:30.473712
+39,195,cec40390-0113-470f-a182-5f192e66e10a,Buget venituri-cheltuieli bilant,Casa Națională de Asigurări de Sănătate,32,XLSX,1.27,2025-05-13T09:31:11.105407
+40,195,2c446447-1962-4a77-a664-f57c54124555,Indicatori programe de sanatate-Indicatori sem I 2021,Casa Națională de Asigurări de Sănătate,37,XLSX,0.61,2022-02-18T09:48:26.675655
+41,190,a6fa5db3-66a3-42a0-b229-65a577448ce9,Indicatori programe de sanatate-Indicatori trim I 2021-,Casa Națională de Asigurări de Sănătate,36,XLSX,0.59,2022-02-18T10:22:47.197779
+42,185,85cda517-4d55-462f-b121-cce7e1d53f56,Denumire furnizori de servicii medicale pe specialitati si judete,Casa Națională de Asigurări de Sănătate,32,XLS,10.15,2025-05-05T11:44:58.990317
+43,180,d1b93f05-c184-4e10-bda1-884b40fa4ce6,Indicatori programe de sanatate- Indicatori programe de sanatate-Indicatori 9 luni 2021,Casa Națională de Asigurări de Sănătate,34,XLSX,0.59,2022-02-18T08:55:33.227923
+44,180,39d3c074-5371-42d5-a0f8-0e5928dcc3c8,Plati POR 2019,Ministerul Dezvoltării Regionale și Administrației Publice,32,XLS|XLSX,,2020-01-30T13:49:46.118919
+45,165,ed84773a-06c6-4016-ad59-8f1d06b8ec1d,Achizitii publice 2024,Autoritatea pentru Digitalizarea României,40,XLS|CSV|.XLS|.XLSX|XLSX|.CSV,1201.43,2025-04-24T05:41:27.310907
+46,160,e0cf7ffc-1fa0-4ffb-a82f-c83981d81f21,Achiziții publice 2025,Autoritatea pentru Digitalizarea României,28,XLSX|.XLSX,366.96,2026-01-22T11:10:14.848574
+47,155,6ac78ea9-43b1-482a-abcc-97a0a0f04545,Indicatori Programe de sănătate 2021,Casa Națională de Asigurări de Sănătate,29,XLSX,0.5,2022-05-13T08:36:28.228288
+48,145,89300286-4b3e-4bee-9af6-8de653e5d2a4,Activitatea consulară a misiunilor diplomatice,Ministerul Afacerilor Externe,35,XLSX|.XLSX,1.69,2026-01-08T13:03:56.467593
+49,145,606bcdb7-fbd7-4190-8857-75275a1b07ae,Programul Anual al Achizitiilor Publice pentru anul bugetar 2020,Ministerul Dezvoltării Regionale și Administrației Publice,23,XLSX,,2020-03-03T10:50:21.038285
+50,140,334bfc2a-41bf-440d-abdc-ceb7624c3ff8,Raport privind venitul minim de incluziune-VMI,Agenția Națională pentru Plăți și Inspecție Socială,22,CSV,0.02,2025-12-19T12:48:36.295260
+51,140,cd20a780-6b6d-4479-918b-0ea7ce8864a8,POR Plati martie 2022,Ministerul Dezvoltării Regionale și Administrației Publice,24,XLS|XLSX,0.91,2022-04-01T11:17:06.463941
+52,135,72769f9a-fa60-453a-b636-243f099f2705,Consum medicamente suportate din FNUASS şi Buget MS,Casa Națională de Asigurări de Sănătate,20,XLSX,0.41,2026-01-12T10:42:33.588468
+53,135,dd545f52-08fb-4e33-8160-6e4d6f2f548e,Achiziții derulate de unitățile sanitare publice in anul 2021,Ministerul Sănătății,39,XLS|.XLSX,631.48,2022-01-04T10:30:47.469062
+54,135,deeae510-7a63-418e-a7d0-cce12754712e,Situaţia plăţilor Ministerul Justiţiei 2019 - Titlul 58,Ministerul Justiției,23,XLSX,,2020-01-16T07:27:28.545152
+55,135,73c6d8e7-5ee8-4167-b1e7-6c840f0c59bb,Situația plăților Ministerul Justiției 2019 - Titlul 20,Ministerul Justiției,23,XLSX,,2020-01-16T06:58:05.916597
+56,130,47128a77-920b-4660-a7b8-fa8fac7dd5a6,Lista organismelor din sectorul public obligate să genereze venituri pentru a acoperi o parte semnificativă a costurilor legate de îndeplinirea atribuțiilor lor publice,Ministerul Finanțelor,22,XLS|XLSX,23.88,2025-11-03T15:40:13.722832
+57,130,feebdc4f-33ee-433c-a76d-5a4b44154ee0,Bugetul Secretariatului General al Guvernului,Secretariatul General al Guvernului,31,XLS|XLSX|.XLSX,1.51,2024-10-12T11:18:50.327778
+58,130,18411b39-6760-4b85-8e87-8a78707060f5,POR Plati mai 2022,Ministerul Dezvoltării Regionale și Administrației Publice,22,XLS|XLSX,0.88,2022-06-07T11:35:14.206724
+59,130,453bdd69-5134-443b-b9ae-3d1727822b87,Plati ANCPI iulie 2020,Ministerul Dezvoltării Regionale și Administrației Publice,22,XLSX,0.33,2020-08-28T11:00:43.911340
+60,130,fed7ddf8-afb7-4e75-ac99-1884b2f16ae2,Plati ANCPI martie 2020,Ministerul Dezvoltării Regionale și Administrației Publice,22,XLSX,2.59,2020-08-28T09:18:02.278880
+61,125,c05aaaec-6c5d-4049-b25b-65b9c2677590,ANCPI-Plati octombrie 2020,Ministerul Dezvoltării Regionale și Administrației Publice,21,XLSX,0.33,2020-11-03T10:46:30.355575
+62,125,4e69b992-b968-4ec9-9092-6ee2e944288e,Plati POR septembrie 2020,Ministerul Dezvoltării Regionale și Administrației Publice,21,XLS|XLSX,0.7,2020-10-02T10:42:01.177062
+63,125,0d19bad1-ea65-4979-a778-989285bf1bf7,"Plati ANCPI, septembrie 2020",Ministerul Dezvoltării Regionale și Administrației Publice,21,XLSX,0.31,2020-10-01T13:29:32.599298
+64,125,81da0e48-eb6d-4786-bbec-500069712af5,Plati PCTE 2019,Ministerul Dezvoltării Regionale și Administrației Publice,21,XLSX,,2020-01-30T14:47:04.296070
+65,120,de32dcee-9f5a-4885-8681-f6380ec645f2,Bilant,Ministerul Justiției,31,XLS|XLSX|.XLSX,0.79,2023-04-12T08:53:31.402558
+66,120,bc9a3908-24ce-44e8-a3b6-aef3e001dcea,POR Plati august 2022,Ministerul Dezvoltării Regionale și Administrației Publice,20,XLS|XLSX,0.67,2022-09-07T09:02:06.632543
+67,120,bf76150f-ad6b-4b95-b45b-e79924b313b9,POR- Plati dec 2021,Ministerul Dezvoltării Regionale și Administrației Publice,20,XLS,0.88,2021-12-31T10:43:45.464265
+68,120,99c4a1f3-f89d-4af3-8a7e-b658abceeae0,Plati POR aprilie 2021,Ministerul Dezvoltării Regionale și Administrației Publice,20,XLS|XLSX,0.75,2021-05-05T11:42:11.745305
+69,120,2d58a49a-6b36-4f5e-8a68-c01308c9504d,Plati ANCPI aprilie 2021,Ministerul Dezvoltării Regionale și Administrației Publice,20,XLSX,0.3,2021-05-04T13:43:52.661043
+70,120,249023a3-9d83-4bec-a9a2-89180b6313b3,Contul de execuție CJ Cluj - 2020,Consiliul Județean Cluj,20,XLS|XLSX,0.84,2021-03-31T11:09:05.597555
+71,120,cce2c4a8-9104-498f-baf5-861595703dd3,"Plati activitate curenta MLPDA, dec 2020",Ministerul Dezvoltării Regionale și Administrației Publice,20,XLSX,0.4,2021-01-04T12:57:46.267303
+72,120,bcb3daa8-31a6-49f8-a183-420f08510a25,POR-Plati octombrie 2020,Ministerul Dezvoltării Regionale și Administrației Publice,20,XLS,0.8,2020-11-03T12:06:53.215334
+73,120,7721fc2c-9a42-4876-bd5b-a0594267b276,MLPDA- Plati activitate curenta august 2020,Ministerul Dezvoltării Regionale și Administrației Publice,20,XLSX,0.35,2020-08-31T13:06:23.868033
+74,120,02f0f743-d935-4938-8184-02925f59f207,Plati POR august 2020,Ministerul Dezvoltării Regionale și Administrației Publice,20,XLS|XLSX,0.44,2020-08-31T12:53:44.409583
+75,120,54f00893-5a8b-4f55-8eb7-396031e28d61,Plati POR mai 2020,Ministerul Dezvoltării Regionale și Administrației Publice,20,XLSX,0.28,2020-06-16T11:47:25.738919
+76,115,0bd604b1-91cc-4462-af09-a7b35576cec2,Bilanţul I.S.C.,Inspectoratul de Stat în Construcții,37,XLS|PDF|XLSX|.XLSX,5.92,2026-01-20T10:53:50.663765
+77,115,3f2280be-bf2a-49d0-b569-58c564630cea,"TOP 10 medicamente in functie de DCI, eliberate prin farmaciile cu circuit deschis",Casa Națională de Asigurări de Sănătate,19,XLS|XLSX,0.7,2026-01-12T10:46:17.639791
+78,115,71e646ab-c111-4e35-bfe8-13aff3353f04,POR Plati noiembrie 2022,Ministerul Dezvoltării Regionale și Administrației Publice,19,XLS|XLSX,0.32,2022-12-07T12:22:17.095125
+79,115,2606cbff-c8ba-4597-bf1b-e84c4a4a3ad8,Plati ANRSC septembrie 2022,Ministerul Dezvoltării Regionale și Administrației Publice,19,XLS,0.48,2022-10-05T13:11:29.037141
+80,115,27b18aff-ca72-4886-abbd-3868105775a4,Plati POR septembrie 2022,Ministerul Dezvoltării Regionale și Administrației Publice,19,XLS|XLSX,0.45,2022-10-05T12:25:09.036321
+81,115,3b5c72d8-c862-483d-8b68-a4758785d811,POR Plati martie 2021,Ministerul Dezvoltării Regionale și Administrației Publice,19,XLS,0.82,2021-04-05T13:15:32.194006
+82,115,b8720391-9608-4c9f-920f-c55bdf20bdbe,Situaţia plăţilor Direcția Națională de Probațiune - Titlu XI,Ministerul Justiției,42,XLSX|.XLSX,0.4,2021-03-16T09:01:24.984154
+83,115,84d0824d-bc19-4b62-aac0-c26934694ea2,Firme înregistrate la Registrul Comerțului până la data de 08 decembrie 2020,Oficiul Național al Registrului Comerțului,13,CSV,550.73,2020-12-09T12:25:19.331774
+84,115,49a61cfe-409c-4e41-9e16-ca4fb04b2213,"MLPDA Plati activitate curenta, septembrie 2020",Ministerul Dezvoltării Regionale și Administrației Publice,19,XLS|XLSX,0.35,2020-10-01T13:13:53.351873
+85,115,c278a324-cc17-4cdd-aebe-40a8e6ef7fac,Plati ANCPI mai 2020,Ministerul Dezvoltării Regionale și Administrației Publice,19,XLSX,0.29,2020-08-28T10:09:52.802967
+86,115,3dc6054e-2027-419d-ae99-080eecb1af50,Plati POR iulie 2020,Ministerul Dezvoltării Regionale și Administrației Publice,19,XLS|XLSX,0.34,2020-08-25T12:37:55.765510
+87,110,45265814-40d5-439d-ac18-7be13967f298,Call Center -  Centrul de suport MAE,Ministerul Afacerilor Externe,32,XLS|.XLS|.XLSX|XLSX|XLSX.,0.2,2026-01-08T13:04:32.626406
+88,110,d8c24d08-22b9-42b2-8439-05051c8ef410,Plati PCTE_noiembrie 2025,Ministerul Dezvoltării Regionale și Administrației Publice,16,XLSX,4.27,2025-12-05T10:26:04.388467
+89,110,7861a98f-4d5c-4faa-90d4-8e934ebd1782,Situații financiare 2023,Ministerul Finanțelor,42,CSV|TXT,183.86,2025-07-28T08:12:13.529247
+90,110,51fca83b-02a5-46da-b894-5d9cac565fa2,Achiziții publice 2022,Autoritatea pentru Digitalizarea României,16,XLS|CSV|.XLS|.XLSX|XLSX|.CSV,880.65,2023-01-05T07:35:58.026343
+91,110,edef61e4-6a0a-4c49-9c59-b6efdca2de11,Plati POR decembrie 2022,Ministerul Dezvoltării Regionale și Administrației Publice,18,XLSX,0.26,2023-01-03T11:26:21.304507
+92,110,567d7044-a1d4-4ac1-8855-2e5039d52d28,ANRSC Plati august 2022,Ministerul Dezvoltării Regionale și Administrației Publice,18,XLS,0.46,2022-09-07T09:49:21.186409
+93,110,a0663e5d-fb43-43b6-8c87-e381cd18f3c5,Plati POR iunie 2022,Ministerul Dezvoltării Regionale și Administrației Publice,18,XLS,0.69,2022-07-06T10:32:34.535649
+94,110,0daf5056-f620-45a8-95af-1f38321de01d,Plati POR aprilie 2022,Ministerul Dezvoltării Regionale și Administrației Publice,18,XLS|XLSX,0.7,2022-05-02T10:41:23.822724
+95,110,34e00c11-44da-4e65-b7fe-fb49f3105901,Plati POR februarie 2022,Ministerul Dezvoltării Regionale și Administrației Publice,18,XLS,0.77,2022-03-01T11:19:19.868004
+96,110,76edc5a2-1da0-45d2-b830-b860ae8993c7,POR Plati oct. 2021,Ministerul Dezvoltării Regionale și Administrației Publice,18,XLS|XLSX,0.66,2021-11-02T11:02:40.297135
+97,110,a9e34187-e414-431a-bf1a-53ebf9611656,Achizitii publice 2019,Autoritatea pentru Digitalizarea României,12,XLSX,101.66,2021-07-15T11:25:32.175847
+98,110,498fe79d-4628-4708-ad89-56d799c7fad2,Plati POR mai 2021,Ministerul Dezvoltării Regionale și Administrației Publice,18,XLS|XLSX,0.74,2021-06-07T12:20:52.206830
+99,110,dcd4affb-4981-4c3b-8629-ebc604cbbcb8,MDLPA Plati activitate curenta aprilie 2021,Ministerul Dezvoltării Regionale și Administrației Publice,18,XLSX,0.3,2021-05-04T12:08:32.363462
+100,110,978c9dfd-4de7-4ead-a9f1-677a4d5b59d0,"MDLPA, Plati activitate curenta februarie 2021",Ministerul Dezvoltării Regionale și Administrației Publice,18,XLSX,0.3,2021-03-01T13:28:23.707178

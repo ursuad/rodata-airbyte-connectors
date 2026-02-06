@@ -1,0 +1,92 @@
+# Health Insurance Budget Execution (Buget CNAS)
+# Data from data.gov.ro - National Health Insurance House
+
+dataset_id: "cec40390-0113-470f-a182-5f192e66e10a"
+table_name: "budget_health"
+description: "Budget execution reports from National Health Insurance House (CNAS)"
+
+# Resource patterns
+resource_patterns:
+  - ".*Bilant.*CNAS.*"
+  - ".*buget.*venituri.*cheltuieli.*"
+
+# Column mappings
+column_mappings:
+  period:
+    source_columns:
+      - "Perioada"
+      - "Data"
+      - "An"
+      - "Trimestru"
+    type: "string"
+    required: true
+    description: "Reporting period"
+
+  budget_category:
+    source_columns:
+      - "Categorie"
+      - "Capitol"
+      - "Indicator"
+      - "Denumire"
+    type: "string"
+    required: true
+    description: "Budget category/chapter"
+
+  budget_code:
+    source_columns:
+      - "Cod"
+      - "Cod bugetar"
+      - "Cod capitol"
+    type: "string"
+    required: false
+    description: "Budget classification code"
+
+  planned_amount:
+    source_columns:
+      - "Prevederi initiale"
+      - "Buget initial"
+      - "Plan"
+      - "Prevederi"
+    type: "money"
+    required: false
+    description: "Initially planned budget amount"
+
+  revised_amount:
+    source_columns:
+      - "Prevederi definitive"
+      - "Buget rectificat"
+      - "Rectificat"
+    type: "money"
+    required: false
+    description: "Revised/adjusted budget amount"
+
+  executed_amount:
+    source_columns:
+      - "Realizari"
+      - "Executie"
+      - "Plati"
+      - "Efectuate"
+    type: "money"
+    required: true
+    description: "Actual executed amount"
+
+  execution_rate:
+    source_columns:
+      - "Grad realizare"
+      - "Procent"
+      - "Rate"
+    type: "float"
+    required: false
+    description: "Budget execution rate (%)"
+
+# Fields for source_row_id hash
+hash_fields:
+  - "period"
+  - "budget_category"
+  - "executed_amount"
+
+# SQLite indexes
+indexes:
+  - columns: ["period"]
+  - columns: ["budget_category"]
+  - columns: ["budget_code"]

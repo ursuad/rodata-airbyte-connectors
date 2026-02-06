@@ -1,0 +1,150 @@
+# SEAP Direct Purchases (Achizitii Directe) 2023
+# Data from data.gov.ro
+
+dataset_id: "07234a4a-8315-4ad5-b761-813a9671a851"
+table_name: "seap_direct_purchases"
+source_year: 2023
+description: "Direct purchases published in SEAP for 2023"
+
+# Resource patterns to match quarterly files
+resource_patterns:
+  - "Achizi.*directe.*T[1-4].*2023"
+  - "achizitii.*directe.*2023"
+
+# Column mappings (same schema as 2025)
+column_mappings:
+  purchase_date:
+    source_columns:
+      - "Data"
+      - "Data achizitie"
+      - "Data Achizitiei"
+      - "Data publicare"
+      - "DataPublicare"
+    type: "date"
+    required: true
+    description: "Date of the direct purchase"
+
+  buyer_name:
+    source_columns:
+      - "Autoritate contractanta"
+      - "Denumire Autoritate"
+      - "Denumire autoritate contractanta"
+      - "Autoritate Contractanta"
+      - "NumeAutoritate"
+    type: "string"
+    required: true
+    description: "Name of the contracting authority (buyer)"
+
+  buyer_cui:
+    source_columns:
+      - "CUI Autoritate"
+      - "CIF Autoritate contractanta"
+      - "CUI"
+      - "CIF"
+      - "CUIAutoritate"
+    type: "cui"
+    required: false
+    description: "Fiscal identification code of the buyer"
+
+  supplier_name:
+    source_columns:
+      - "Furnizor"
+      - "Castigator"
+      - "Denumire castigator"
+      - "Denumire Furnizor"
+      - "NumeFurnizor"
+      - "Operator economic"
+    type: "string"
+    required: true
+    description: "Name of the supplier"
+
+  supplier_cui:
+    source_columns:
+      - "CUI Furnizor"
+      - "CIF Castigator"
+      - "CUI Castigator"
+      - "CIF Furnizor"
+      - "CUIFurnizor"
+    type: "cui"
+    required: false
+    description: "Fiscal identification code of the supplier"
+
+  cpv_code:
+    source_columns:
+      - "Cod CPV"
+      - "CPV"
+      - "CodCPV"
+      - "Cod CPV principal"
+    type: "string"
+    required: false
+    description: "Common Procurement Vocabulary code"
+
+  cpv_description:
+    source_columns:
+      - "Denumire CPV"
+      - "Descriere CPV"
+      - "DenumireCPV"
+    type: "string"
+    required: false
+    description: "Description of the CPV code"
+
+  description:
+    source_columns:
+      - "Descriere"
+      - "Denumire"
+      - "Denumire achizitie"
+      - "Obiect"
+      - "Obiectul achizitiei"
+    type: "string"
+    required: false
+    description: "Description of the purchase"
+
+  amount_ron:
+    source_columns:
+      - "Valoare"
+      - "Valoare RON"
+      - "Valoare (fara TVA)"
+      - "Valoare fara TVA"
+      - "ValoareRON"
+      - "Valoare estimata"
+    type: "money"
+    required: true
+    description: "Value in RON (without VAT)"
+
+  amount_with_vat:
+    source_columns:
+      - "Valoare cu TVA"
+      - "Valoare (cu TVA)"
+      - "ValoareCuTVA"
+    type: "money"
+    required: false
+    description: "Value in RON (with VAT)"
+
+  currency:
+    source_columns:
+      - "Moneda"
+      - "Valuta"
+    type: "string"
+    required: false
+    description: "Currency code"
+
+# Fields for source_row_id hash
+hash_fields:
+  - "purchase_date"
+  - "buyer_cui"
+  - "supplier_cui"
+  - "amount_ron"
+  - "description"
+
+# Period extraction
+period_extraction:
+  pattern: "T([1-4]).*20(\\d{2})"
+  format: "20{year}Q{quarter}"
+
+# SQLite indexes
+indexes:
+  - columns: ["buyer_cui"]
+  - columns: ["supplier_cui"]
+  - columns: ["purchase_date"]
+  - columns: ["source_period"]
+  - columns: ["buyer_cui", "supplier_cui"]

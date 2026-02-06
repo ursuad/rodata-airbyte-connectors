@@ -1,0 +1,21 @@
+documentationUrl: https://github.com/code4romania/rodata
+connectionSpecification:
+  $schema: http://json-schema.org/draft-07/schema#
+  title: ONRC Companies Source Spec
+  type: object
+  required: []
+  additionalProperties: true
+  properties:
+    include_inactive:
+      type: boolean
+      title: Include Inactive Companies
+      description: Include companies that are marked as inactive or dissolved
+      default: true
+      order: 0
+
+    ckan_base_url:
+      type: string
+      title: CKAN Base URL
+      description: Base URL for the CKAN instance (default is data.gov.ro)
+      default: https://data.gov.ro
+      order: 1

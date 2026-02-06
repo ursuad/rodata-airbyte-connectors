@@ -1,0 +1,100 @@
+# POCA EU Fund Payments (Plati catre beneficiari POCA)
+# Data from data.gov.ro - Ministry of Regional Development
+
+dataset_id: "6668e403-d8fc-47f3-b4ba-40576c96e949"
+table_name: "poca_payments"
+description: "EU Operational Programme payments to beneficiaries"
+
+# Resource patterns
+resource_patterns:
+  - ".*plati.*beneficiari.*"
+  - ".*POCA.*"
+
+# Column mappings
+column_mappings:
+  payment_date:
+    source_columns:
+      - "Data"
+      - "Data plata"
+      - "Data platii"
+      - "Period"
+    type: "date"
+    required: true
+    description: "Payment date"
+
+  beneficiary_name:
+    source_columns:
+      - "Beneficiar"
+      - "Denumire beneficiar"
+      - "Nume beneficiar"
+    type: "string"
+    required: true
+    description: "Name of the payment beneficiary"
+
+  beneficiary_cui:
+    source_columns:
+      - "CUI"
+      - "CIF"
+      - "CUI Beneficiar"
+    type: "cui"
+    required: false
+    description: "Fiscal ID of beneficiary"
+
+  project_title:
+    source_columns:
+      - "Titlu proiect"
+      - "Denumire proiect"
+      - "Proiect"
+    type: "string"
+    required: false
+    description: "Project title"
+
+  project_code:
+    source_columns:
+      - "Cod proiect"
+      - "SMIS"
+      - "Cod SMIS"
+    type: "string"
+    required: false
+    description: "Project code/SMIS ID"
+
+  amount_paid:
+    source_columns:
+      - "Suma platita"
+      - "Valoare"
+      - "Suma"
+      - "Amount"
+    type: "money"
+    required: true
+    description: "Amount paid in RON"
+
+  funding_source:
+    source_columns:
+      - "Sursa finantare"
+      - "Program"
+      - "Fond"
+    type: "string"
+    required: false
+    description: "Funding source/programme"
+
+  region:
+    source_columns:
+      - "Regiune"
+      - "Judet"
+      - "Locatie"
+    type: "string"
+    required: false
+    description: "Region/county"
+
+# Fields for source_row_id hash
+hash_fields:
+  - "payment_date"
+  - "beneficiary_cui"
+  - "amount_paid"
+  - "project_code"
+
+# SQLite indexes
+indexes:
+  - columns: ["beneficiary_cui"]
+  - columns: ["payment_date"]
+  - columns: ["project_code"]

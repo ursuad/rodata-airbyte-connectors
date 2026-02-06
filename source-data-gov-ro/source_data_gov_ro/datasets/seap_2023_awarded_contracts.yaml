@@ -1,0 +1,143 @@
+# SEAP Awarded Contracts (Contracte Atribuite) 2023
+# Data from data.gov.ro
+
+dataset_id: "07234a4a-8315-4ad5-b761-813a9671a851"
+table_name: "seap_awarded_contracts"
+source_year: 2023
+description: "Contract awards published in SEAP for 2023"
+
+# Resource patterns to match quarterly files
+resource_patterns:
+  - "Contracte.*T[1-4].*2023"
+  - "contracte.*2023"
+
+# Column mappings
+column_mappings:
+  award_date:
+    source_columns:
+      - "Data"
+      - "Data atribuire"
+      - "Data contract"
+      - "Data semnare"
+      - "DataAtribuire"
+    type: "date"
+    required: true
+    description: "Date the contract was awarded"
+
+  buyer_name:
+    source_columns:
+      - "Autoritate contractanta"
+      - "Denumire Autoritate"
+      - "Denumire autoritate contractanta"
+      - "Autoritate Contractanta"
+    type: "string"
+    required: true
+    description: "Name of the contracting authority (buyer)"
+
+  buyer_cui:
+    source_columns:
+      - "CUI Autoritate"
+      - "CIF Autoritate contractanta"
+      - "CUI"
+      - "CIF"
+    type: "cui"
+    required: false
+    description: "Fiscal identification code of the buyer"
+
+  supplier_name:
+    source_columns:
+      - "Castigator"
+      - "Furnizor"
+      - "Denumire castigator"
+      - "Denumire Furnizor"
+      - "Operator economic"
+    type: "string"
+    required: true
+    description: "Name of the supplier/winner"
+
+  supplier_cui:
+    source_columns:
+      - "CUI Castigator"
+      - "CIF Castigator"
+      - "CUI Furnizor"
+      - "CIF Furnizor"
+    type: "cui"
+    required: false
+    description: "Fiscal identification code of the supplier"
+
+  contract_title:
+    source_columns:
+      - "Titlu"
+      - "Titlu contract"
+      - "Denumire"
+      - "Obiect"
+      - "Obiectul contractului"
+    type: "string"
+    required: false
+    description: "Title or subject of the contract"
+
+  contract_number:
+    source_columns:
+      - "Numar contract"
+      - "Nr. contract"
+      - "NumarContract"
+    type: "string"
+    required: false
+    description: "Contract number"
+
+  cpv_code:
+    source_columns:
+      - "Cod CPV"
+      - "CPV"
+      - "CodCPV"
+    type: "string"
+    required: false
+    description: "Common Procurement Vocabulary code"
+
+  contract_value_ron:
+    source_columns:
+      - "Valoare"
+      - "Valoare contract"
+      - "Valoare RON"
+      - "Valoare (fara TVA)"
+    type: "money"
+    required: true
+    description: "Contract value in RON"
+
+  procedure_type:
+    source_columns:
+      - "Tip procedura"
+      - "Procedura"
+      - "TipProcedura"
+    type: "string"
+    required: false
+    description: "Type of procurement procedure"
+
+  announcement_id:
+    source_columns:
+      - "Numar anunt"
+      - "ID Anunt"
+      - "NumarAnunt"
+    type: "string"
+    required: false
+    description: "Announcement/notice ID"
+
+# Fields for source_row_id hash
+hash_fields:
+  - "award_date"
+  - "buyer_cui"
+  - "supplier_cui"
+  - "contract_value_ron"
+  - "contract_number"
+
+# Period extraction
+period_extraction:
+  pattern: "T([1-4]).*20(\\d{2})"
+  format: "20{year}Q{quarter}"
+
+# SQLite indexes
+indexes:
+  - columns: ["buyer_cui"]
+  - columns: ["supplier_cui"]
+  - columns: ["award_date"]
+  - columns: ["buyer_cui", "supplier_cui"]

@@ -1,0 +1,90 @@
+# ANCPI Property Sales (Dinamica Vanzarilor de Imobile)
+# Data from data.gov.ro - National Cadastre Agency
+
+dataset_id: "8547f1d6-9d8d-43f5-8c81-b98daf389fed"
+table_name: "ancpi_property_sales"
+description: "Real estate transaction data from the National Cadastre and Land Registry Agency"
+
+# Resource patterns to match monthly CSV files
+resource_patterns:
+  - ".*202[0-9].*\\.csv"
+  - "dinamica.*vanzari"
+
+# Column mappings
+column_mappings:
+  period:
+    source_columns:
+      - "Luna"
+      - "Perioada"
+      - "Month"
+    type: "string"
+    required: true
+    description: "Reporting period (month/year)"
+
+  county:
+    source_columns:
+      - "Judet"
+      - "Judetul"
+      - "County"
+    type: "string"
+    required: true
+    description: "County/region name"
+
+  property_type:
+    source_columns:
+      - "Tip imobil"
+      - "Tip"
+      - "Categorie"
+    type: "string"
+    required: false
+    description: "Type of property (intravilan/extravilan, with/without construction)"
+
+  location_type:
+    source_columns:
+      - "Zona"
+      - "Intravilan"
+      - "Extravilan"
+    type: "string"
+    required: false
+    description: "Location type (urban/rural)"
+
+  transaction_count:
+    source_columns:
+      - "Nr tranzactii"
+      - "Numar"
+      - "Count"
+      - "Tranzactii"
+    type: "integer"
+    required: true
+    description: "Number of transactions"
+
+  total_area:
+    source_columns:
+      - "Suprafata"
+      - "Suprafata totala"
+      - "Total Area"
+    type: "float"
+    required: false
+    description: "Total area in square meters"
+
+  total_value:
+    source_columns:
+      - "Valoare"
+      - "Valoare totala"
+      - "Total Value"
+    type: "money"
+    required: false
+    description: "Total transaction value"
+
+# Fields for source_row_id hash
+hash_fields:
+  - "period"
+  - "county"
+  - "property_type"
+  - "transaction_count"
+
+# SQLite indexes
+indexes:
+  - columns: ["county"]
+  - columns: ["period"]
+  - columns: ["property_type"]
